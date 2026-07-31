@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-07-31T16:51:42.606385+00:00",
+  "project": "NexusEngine LOD Showcase",
+  "schemaVersion": "repo-image-pack.v1",
+  "settings": {
+    "backgroundColor": "#F4EEDC",
+    "coverResizeMode": "contain-pad-no-crop",
+    "edgeContract": 1,
+    "keyColor": "#FF00FF",
+    "logoPosition": "top-center",
+    "logoSize": 190,
+    "opaqueThreshold": 220.0,
+    "primaryColor": "#0B5D46",
+    "sourceMode": "chroma",
+    "transparentThreshold": 12.0
+  },
+  "sha256": {
+    "cover-1280x640.png": "01fd42ec2f37e23a0f6ab6c2423b5750421da9cdd967703d27820bb2594978dd",
+    "cover-source.png": "698207e548c569b91cebb4e29abb913825e105b62daa9ab91534b2c2b297bf7a",
+    "logo-1024.png": "97638be5688fe578f8f7a640158ef685f7889c895419deb2bbc8229f4b871d2e",
+    "logo-256.png": "5577819423efb1f4ad711dc61f469eeb9035be375613169a8bb6e9b98d67958b",
+    "logo-512.png": "e156d01ab88b85bc688d800e033dfe84fca920487b1c2f406630f8675075cfea",
+    "logo-mask.png": "0cf5be1f68a894ca5a2a8ab22cde976660f17d5f0ee969eabec0606e12be1283",
+    "logo-mask.svg": "739011fe7da27acdae0d905a4f24b80f08476df559c7953cd08da8cf80856372",
+    "logo-source.png": "ae17632bfa28f49ddd9027063b9ccb3c71fbceac3d9b4f5d34b23eff65ccc9d2",
+    "logo-transparent.png": "9956448a7ad7a96fb5695918ddef25a98cd352fd881d63fc0af5d4c2c22099fe",
+    "social-card.png": "1bb40ddc982398389c78b33b665137de28c4916214edcebd83262d218cdfe27c"
+  },
+  "source": {
+    "coverFilename": "cover-source.png",
+    "coverSha256": "7bfb0470cdfdd13929c5649380ea77e094870c2e3cd4710530d397317c861e79",
+    "logoFilename": "logo-source.png",
+    "logoSha256": "aa09f840084d3f24407bb5b0f48b177c0d71404b32dd9409a7acb26cd7b80887"
+  },
+  "summary": "A standalone WebGL2 laboratory for inspecting and stress-testing world level-of-detail behavior across procedural meshes, Gaussian representations, culling, and large instanced scenes.",
+  "tools": {
+    "chromaHelper": {
+      "name": "imagegen/remove_chroma_key.py",
+      "sha256": "3f7b9b14ad5c90f37618bc1c16a039a2076abca12ddc41b3ae470e2b1cad6c0e"
+    },
+    "ffmpeg": "ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers",
+    "ffprobe": "ffprobe version 8.0.1 Copyright (c) 2007-2025 the FFmpeg developers"
+  },
+  "validation": {
+    "dimensions": {
+      "cover-1280x640.png": [
+        1280,
+        640
+      ],
+      "logo-1024.png": [
+        1024,
+        1024
+      ],
+      "logo-256.png": [
+        256,
+        256
+      ],
+      "logo-512.png": [
+        512,
+        512
+      ],
+      "logo-mask.png": [
+        1254,
+        1254
+      ],
+      "logo-source.png": [
+        1254,
+        1254
+      ],
+      "logo-transparent.png": [
+        1254,
+        1254
+      ],
+      "social-card.png": [
+        1280,
+        640
+      ]
+    },
+    "maskCoverage": 0.19805,
+    "status": "pass",
+    "transparentCornerAlpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
